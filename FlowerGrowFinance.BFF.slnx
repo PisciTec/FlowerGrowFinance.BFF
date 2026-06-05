@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FlowerGrowFinance.Api/FlowerGrowFinance.Api.csproj" />
+    <Project Path="src/FlowerGrowFinance.Application/FlowerGrowFinance.Application.csproj" />
+    <Project Path="src/FlowerGrowFinance.Domain/FlowerGrowFinance.Domain.csproj" />
+    <Project Path="src/FlowerGrowFinance.Infrastructure/FlowerGrowFinance.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FlowerGrowFinance.IntegrationTests/FlowerGrowFinance.IntegrationTests.csproj" />
+    <Project Path="tests/FlowerGrowFinance.UnitTests/FlowerGrowFinance.UnitTests.csproj" />
+  </Folder>
+</Solution>

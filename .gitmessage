@@ -1,0 +1,23 @@
+[subject]
+
+[body]
+
+# Conventional Commits: <type>(<scope>): <description>
+#
+# Types:
+#   feat     - New feature
+#   fix      - Bug fix
+#   test     - Adding/updating tests
+#   refactor - Code change without feature/bug
+#   chore    - Dependencies, config, tooling
+#   docs     - Documentation only
+#   perf     - Performance improvement
+#
+# Scopes válidos: api, debts, payments, incomes, dashboard, auth, db, test, deps, skills
+#
+# Examples:
+#   feat(debts): add CRUD endpoints with JWT auth
+#   test(dashboard): add metrics calculation unit tests
+#   fix(payments): correct upsert behavior on toggle paid
+#   chore(deps): update EF Core to 9.x
+#   docs(skills): add EF Core integration guide
